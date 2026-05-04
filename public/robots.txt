@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://akamai-builders-demo.thewateringhole-team.workers.dev/sitemap.xml
